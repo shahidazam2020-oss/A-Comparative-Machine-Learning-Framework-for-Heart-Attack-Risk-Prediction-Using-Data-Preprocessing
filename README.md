@@ -650,7 +650,7 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 ### 🔬 Research Interests
 
-📊 Data Analysis • 🔬 Research •
+📊 Data Analysis • 🔬 Research • • 🤖 Machine Learning
     
 ### 🌐 Professional & Academic Profiles
 
