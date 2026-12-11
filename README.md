@@ -648,6 +648,8 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 <div align="center">
 
+### 🔬 Research Interests
+
     
 ### 🌐 Professional & Academic Profiles
 
