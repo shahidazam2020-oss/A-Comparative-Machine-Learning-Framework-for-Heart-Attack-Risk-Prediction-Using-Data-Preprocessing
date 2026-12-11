@@ -652,7 +652,7 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 📊 Data Analysis • 🔬 Research • • 🤖 Machine Learning  • 🔐 Cybersecurity • 🌐 IoT
 
-
+`Artificial Intelligence`
     
 ### 🌐 Professional & Academic Profiles
 
