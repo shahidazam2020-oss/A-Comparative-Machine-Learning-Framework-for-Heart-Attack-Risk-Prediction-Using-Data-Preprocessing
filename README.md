@@ -641,7 +641,7 @@ My academic and research interests include Machine Learning, Deep Learning, Arti
 I welcome opportunities for academic collaboration, research discussions, and professional networking.
 
 - 🎓 **Degree / Field:**  MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:**
+- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
 
 ### 🌐 Professional & Academic Profiles
 
