@@ -652,7 +652,7 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 📊 Data Analysis • 🔬 Research • • 🤖 Machine Learning  • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence`· `Machine Learning`· `Deep Learning`· `Healthcare AI`· `Predictive Modeling`· `Explainable AI`· `Natural Language Processing`
+`Artificial Intelligence`· `Machine Learning`· `Deep Learning`· `Healthcare AI`· `Predictive Modeling`· `Explainable AI`· `Natural Language Processing`· `Large Language Models`
     
 ### 🌐 Professional & Academic Profiles
 
