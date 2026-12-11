@@ -658,10 +658,6 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 </div>
 
-### 🔬 Research Interests
-
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
-
 ---
 
 # 🤝 CONTRIBUTING
