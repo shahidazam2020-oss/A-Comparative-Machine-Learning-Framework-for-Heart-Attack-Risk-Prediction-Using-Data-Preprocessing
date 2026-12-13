@@ -32,6 +32,7 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+  <img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=0072FF&style=flat-square" alt="Repository Views">
   <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square">
 </p>
 
